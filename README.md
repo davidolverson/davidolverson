@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://moderngrindtech.com">
-    <img src="./assets/signature/signature-quote-banner.jpeg" alt="The grind, modernized: Modern Grind Technology" width="100%" />
+    <img src="./assets/signature/mgt-banner.jpg" alt="The grind, modernized. Modern Grind Technology, AI-native software studio" width="100%" />
   </a>
 </p>
 
