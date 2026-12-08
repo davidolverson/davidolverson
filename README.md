@@ -1,18 +1,18 @@
 <p align="center">
   <a href="https://moderngrindtech.com">
-    <img src="./assets/signature/signature-quote-banner.jpeg" alt="The grind, modernized — Modern Grind Technology" width="100%" />
+    <img src="./assets/signature/signature-quote-banner.jpeg" alt="The grind, modernized: Modern Grind Technology" width="100%" />
   </a>
 </p>
 
 <h1 align="center">David Olverson</h1>
 <p align="center">
   <a href="https://moderngrindtech.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0B5D3B&center=true&vCenter=true&width=600&lines=Solo+AI-Native+Developer;Founder+of+Modern+Grind+Technology;Shipping+with+Claude+Code+as+my+dev+environment;Real+Estate+-+Fintech+-+Gaming+-+Content+Automation" alt="Solo AI-Native Developer, Founder of Modern Grind Technology" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=B5FF00&center=true&vCenter=true&width=600&lines=Solo+AI-Native+Developer;Founder+of+Modern+Grind+Technology;Shipping+with+Claude+Code+as+my+dev+environment;Web+Apps+-+Discord+Bots+-+Games+-+AI+Automation" alt="Solo AI-Native Developer, Founder of Modern Grind Technology" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://moderngrindtech.com"><img src="https://img.shields.io/badge/Website-moderngrindtech.com-0b5d3b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://moderngrindtech.com"><img src="https://img.shields.io/badge/Website-moderngrindtech.com-080A0B?style=for-the-badge&logo=googlechrome&logoColor=B5FF00" alt="Website" /></a>
   <a href="https://www.linkedin.com/in/davidolverson"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/ModernGrindTech"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="mailto:david@moderngrindtech.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -20,42 +20,52 @@
 
 ---
 
-I ship production-grade AI-native software as a solo studio — moving at the velocity of a four-person team by running Claude Code as my primary development environment. Below is a cross-section of platforms I've designed, built, and shipped across real estate, fintech, gaming, and content automation.
+I run Modern Grind Technology, a solo AI-native software studio. I build and ship production web apps, Discord bots, game platforms and AI automation, with Claude Code as my main development environment. Need something built? Get a fixed-price estimate at [moderngrindtech.com/estimate](https://moderngrindtech.com/estimate).
 
 ### Selected work
 
-**13 platforms designed, built and shipped · 10 live in production today.**
+Full write-ups for each project: [moderngrindtech.com/case-studies](https://moderngrindtech.com/case-studies)
 
-#### Platforms
+#### Own products
 
-**[Modern Grind Technology](https://moderngrindtech.com)** <img src="https://img.shields.io/badge/live-0b5d3b?style=flat-square" alt="Live" /><br>
-My solo software studio and the brand everything ships under. Next.js 16, Tailwind v4, Prisma. Beyond the marketing site, it runs a full internal control plane — CRM, billing, a Mission Control agent-orchestration dashboard, content radar, and a multi-terminal session board — that operates the entire business day to day.
+**[Modern Grind Technology](https://moderngrindtech.com)** <img src="https://img.shields.io/badge/live-B5FF00?style=flat-square&labelColor=080A0B" alt="Live" /><br>
+My software studio and the brand everything ships under. Next.js 16, Tailwind v4, Prisma. Besides the public site it runs the business: a free project estimator with live pricing, project briefs, invoicing and payments, a CRM and an agent control plane.
 
-**[Check Up](https://checkup.gg)** <img src="https://img.shields.io/badge/live-0b5d3b?style=flat-square" alt="Live" /><br>
-A competitive NBA 2K league platform running two concurrent draft leagues (Triple Threat 3v3 and Ascend 5v5) that share teams, logos, and players. Next.js, Neon Postgres, Discord. Features OCR stat tracking that reads box scores straight from 2K screenshots, a live draft engine, standings and awards, broadcast/watch-party scenes, General Manager and front-office role systems, and full payments (Whop in, PayPal payouts out).
+**[Nation](https://playthenation.com)** <img src="https://img.shields.io/badge/live-B5FF00?style=flat-square&labelColor=080A0B" alt="Live" /><br>
+My own community basketball game platform: a Windows launcher, player accounts and Passports, leaderboards read from the game servers, a live status page and seasonal events.
 
-**[ZEVR](https://zevr.gg)** <img src="https://img.shields.io/badge/live-0b5d3b?style=flat-square" alt="Live" /><br>
-An esports organization being built in the open, where opportunity is earned and recorded rather than bought. Next.js, Postgres, Discord. A public org site plus a demo surface at [demo.zevr.gg](https://demo.zevr.gg), backed by a competition and community platform: four ways in, none of them bought, and a competitive record that follows the player rather than the roster.
+**[Pantheon](https://pantheonquest.com)** <img src="https://img.shields.io/badge/in%20development-C0C7D1?style=flat-square" alt="In development" /><br>
+My own game: an old-school MMORPG growing into a player-driven sandbox, with our own 3D client in team testing. The website is live with a waitlist, hiscores, a wiki and a Discord.
 
-**[NuroPicks](https://nuropicks.com)** <img src="https://img.shields.io/badge/live-0b5d3b?style=flat-square" alt="Live" /><br>
-An AI-powered sports-betting intelligence platform pairing a Discord bot with a web app. Next.js plus a scheduled bot worker. Generates a daily props "board," tracks closing-line value on every pick, consensus-prices across multiple sportsbooks (DraftKings, BetMGM, BetRivers, Bovada, Lucky Rebel), and layers in a fantasy surface — turning raw lines into a measurable edge.
+**[Service Plug](https://serviceplug.net)** <img src="https://img.shields.io/badge/live-B5FF00?style=flat-square&labelColor=080A0B" alt="Live" /><br>
+An NBA 2K services marketplace run through Discord. Next.js and Discord.js on Railway. Ticketing, seller verification, a grinder payout ledger, live chat, referrals and a self-hosted finance app for the team.
 
-**[PALM6](https://palm6rp.com)** <img src="https://img.shields.io/badge/live%20·%20founding%20beta-9a6b1f?style=flat-square" alt="Live (Founding Beta)" /><br>
-A serious, whitelisted GTA V roleplay city built on FiveM/QBox. Player-run economy across five districts, player-owned businesses with real payroll and ledgers, gangs and turf, full civilian/PD/EMS/judicial departments, and a custom Def Jam-style fight club minigame with sportsbook-style betting — paired with a Next.js companion site handling whitelist, dispatch/MDT, and court dockets.
+**[SherpaGrinders](https://sherpagrinders.com)** <img src="https://img.shields.io/badge/live-B5FF00?style=flat-square&labelColor=080A0B" alt="Live" /><br>
+The Old School RuneScape sibling of Service Plug: gold, accounts and services, with a Discord-driven order flow, live gold pricing and order tracking.
 
-**[Service Plug](https://serviceplug.net)** <img src="https://img.shields.io/badge/live-0b5d3b?style=flat-square" alt="Live" /><br>
-An all-in-one NBA 2K services marketplace with deep Discord-bot orchestration. Next.js and Discord.js on Railway. Handles the full order lifecycle — unified ticketing, a grinder/worker payout ledger with batch payouts, live chat, referrals, and giveaways.
+**[ZEVR](https://zevr.gg)** <img src="https://img.shields.io/badge/live-B5FF00?style=flat-square&labelColor=080A0B" alt="Live" /><br>
+An esports organization built in the open, where opportunity is earned and recorded rather than bought. Next.js, Postgres, Discord, with a demo at [demo.zevr.gg](https://demo.zevr.gg).
 
-**[SherpaGrinders](https://sherpagrinders.com)** <img src="https://img.shields.io/badge/live-0b5d3b?style=flat-square" alt="Live" /><br>
-The Old-School RuneScape sibling of Service Plug — a gold, accounts, and services marketplace. A Discord-bot-driven order and fulfillment platform with a data-driven OSRS service catalog, live gold pricing, order tracking, and a "rip engine" for sourcing.
+**[NuroPicks](https://nuropicks.com)** <img src="https://img.shields.io/badge/live-B5FF00?style=flat-square&labelColor=080A0B" alt="Live" /><br>
+Sports-betting intelligence: a Discord bot plus a web app with a daily props board, closing-line value tracking on every pick and consensus pricing across sportsbooks.
 
-**VIBE CRM** <img src="https://img.shields.io/badge/in%20development-5a5a5a?style=flat-square" alt="In development" /><br>
-A multi-tenant CRM and lead engine for vertically integrated real-estate operators who run several business lines at once (real estate, mortgage, insurance, investing). Next.js, Prisma, Clerk, Stripe, and Twilio.
+**[PALM6](https://palm6rp.com)** <img src="https://img.shields.io/badge/live%20%C2%B7%20founding%20beta-C0C7D1?style=flat-square" alt="Live (founding beta)" /><br>
+A whitelisted GTA V roleplay city on FiveM/QBox with a player-run economy, player-owned businesses with real payroll, and a Next.js companion site for whitelist, dispatch and court dockets.
 
 #### Client work
 
-**SolSip** <img src="https://img.shields.io/badge/in%20development%20·%20client-5a5a5a?style=flat-square" alt="In development (client)" /><br>
-A mobile med-spa booking and service platform for a San Francisco Bay Area practice. Booking is being kept platform-agnostic by design, and infrastructure is intentionally provisioned under the client's own accounts rather than mine — full client ownership from day one.
+**[Inflextech](https://inflextech.com)** <img src="https://img.shields.io/badge/live-B5FF00?style=flat-square&labelColor=080A0B" alt="Live" /><br>
+Website for an edge sensing technology company: a Three.js hero, the founder's own system diagrams, a private admin with a blog editor, and a strict nonce-based CSP.
+
+**[SolSip](https://solsipholistic.com)** <img src="https://img.shields.io/badge/live-B5FF00?style=flat-square&labelColor=080A0B" alt="Live" /><br>
+An at-home holistic wellness service in San Francisco: 36 treatments across 5 menus, booking that opens on the right treatment, a service-area check, and an admin the owner edits herself.
+
+**[Begij Shop](https://begij.com)** <img src="https://img.shields.io/badge/live-B5FF00?style=flat-square&labelColor=080A0B" alt="Live" /><br>
+Buy and sell Old School RuneScape gold and sell CS2 skins, with live per-1M pricing in USD or EUR, crypto checkout, order tracking and a two-factor admin the owner runs himself.
+
+**[BeatMatchmaker](https://beatmatchmaker.com)** <img src="https://img.shields.io/badge/in%20development-C0C7D1?style=flat-square" alt="In development" /><br>
+Producers and artists matched by sound. The rebuilt app (Matchmaker, Placements, Mentorship) runs on staging, and a live waitlist gates the public site until launch.
+
 
 ### Stack
 
@@ -64,7 +74,7 @@ A mobile med-spa booking and service platform for a San Francisco Bay Area pract
 </p>
 
 **AI / Agents** · Claude Code · Model Context Protocol · Anthropic SDK · LangChain
-**Infra** · Railway · DigitalOcean (Coolify) · Neon · Cloudflare
+**Infra** · Railway · Coolify (self-hosted) · Neon · Cloudflare
 
 ### GitHub activity
 
@@ -85,11 +95,12 @@ A mobile med-spa booking and service platform for a San Francisco Bay Area pract
 - US Army 92Y Unit Supply Specialist (2016–2021)
 - 2K UPA professional esports competitor
 - Writing code since age 15
-- Based in Virginia, USA
+- Based in San Antonio, Texas
 
 ### Find me
 
 - **Website** · [moderngrindtech.com](https://moderngrindtech.com)
+- **Free estimate** · [moderngrindtech.com/estimate](https://moderngrindtech.com/estimate)
 - **About** · [moderngrindtech.com/about](https://moderngrindtech.com/about)
 - **LinkedIn** · [davidolverson](https://www.linkedin.com/in/davidolverson)
 - **X** · [@ModernGrindTech](https://x.com/ModernGrindTech)
