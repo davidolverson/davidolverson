@@ -70,7 +70,7 @@ Producers and artists matched by sound. The rebuilt app (Matchmaker, Placements,
 ### Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,fastapi,nodejs,python,postgres,prisma,mysql,docker,git,github,githubactions,cloudflare,vercel,kotlin,discordjs,threejs" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,fastapi,nodejs,python,postgres,prisma,mysql,docker,git,github,githubactions,cloudflare,kotlin,discordjs,threejs" alt="Tech stack icons" />
 </p>
 
 **AI / Agents** · Claude Code · Model Context Protocol · Anthropic SDK · LangChain
