@@ -7,7 +7,7 @@
 <h1 align="center">David Olverson</h1>
 <p align="center">
   <a href="https://moderngrindtech.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=B5FF00&center=true&vCenter=true&width=600&lines=Solo+AI-Native+Developer;Founder+of+Modern+Grind+Technology;Shipping+with+Claude+Code+as+my+dev+environment;Web+Apps+-+Discord+Bots+-+Games+-+AI+Automation" alt="Solo AI-Native Developer, Founder of Modern Grind Technology" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=B5FF00&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Founder+of+Modern+Grind+Technology;Code+Review+-+Testing+-+AI+Evaluation;TypeScript+-+React+-+Node.js" alt="Full-stack developer and founder of Modern Grind Technology" />
   </a>
 </p>
 
@@ -20,7 +20,15 @@
 
 ---
 
-I run Modern Grind Technology, a solo AI-native software studio. I build and ship production web apps, Discord bots, game platforms and AI automation, with Claude Code as my main development environment. Need something built? Get a fixed-price estimate at [moderngrindtech.com/estimate](https://moderngrindtech.com/estimate).
+I'm David, a full-stack developer, Army veteran and founder of Modern Grind Technology in San Antonio. I build and maintain web apps, APIs, Discord integrations and automation. Most of my work is in TypeScript, React, Next.js and Node.js. I use coding agents in my workflow, but I review the changes, run tests and check what actually works before a release.
+
+### Code review and AI evaluation
+
+- [Claude Code verification skill](https://github.com/davidolverson/claude-code-verification-skill) — an open-source checklist for checking test results, actual output, file changes and regressions before calling a task done. It's a prompt-based workflow, not a replacement for independent tests or CI.
+- [Service Plug case study](https://www.moderngrindtech.com/case-studies/2k-service-plug) — a practical example of keeping orders, access and staff workflows consistent across a web marketplace and Discord.
+- [More production work and case studies](https://www.moderngrindtech.com/case-studies) — examples of full-stack engineering and integrations. Client code and data stay private.
+
+When reviewing a change, I start with the expected behavior, reproduce the issue, inspect the diff and test edge cases. A green test is useful only when it demonstrates the behavior the task asked for.
 
 ### Selected work
 
@@ -108,6 +116,6 @@ Producers and artists matched by sound. The rebuilt app (Matchmaker, Placements,
 
 ### Open to
 
-- AI engineer / staff engineer roles at AI-forward product companies
+- Full-stack engineering, code review, and AI evaluation contracts or roles
 - Technical founder / founding engineer conversations
 - High-leverage freelance engagements
