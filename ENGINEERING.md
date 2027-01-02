@@ -40,6 +40,12 @@ npm test -- tests/migration-integrity.test.ts
 
 On January 2, 2027, **65 focused tests passed** in an isolated local run. The run used Node.js 24.24.0, Vitest 4.1.6 for invoicing, and Vitest 4.1.11 with Zod 4.4.3 for migration checks. The Vitest suites used the versions pinned in the respective lockfiles. This run covered selected sources only. It did not include full builds, browser tests, CI, live payment services or a running database.
 
+## Follow-up fix for ambiguous invoice amounts
+
+Typing `1,25` used to show $125 in the invoice calculator. The parser discarded commas before checking the number. It now validates thousands separators first, keeps `$1,234.50` valid and rejects ambiguous amounts so the user can correct them.
+
+The same parser appears in the [contractor template](https://github.com/davidolverson/remodeling-contractor-site/commit/572876317dff14353f63b88d6efc1b67a4bc1046) and the [consulting template](https://github.com/davidolverson/owners-rep-consulting-platform/commit/3b5c3fcd1ce56a729ce58d61e4ebf7431735d935). Three new tests cover misplaced commas, spaces between digits and repeated signs or currency symbols. The expanded invoice suite passed all 41 tests in each template in isolation. Run the invoice command above in either repository.
+
 ## More code to inspect
 
 These links follow the current project branches.
