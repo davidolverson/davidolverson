@@ -1,35 +1,40 @@
 [![Modern Grind Technology • Software engineering and AI automation](./assets/signature/mgt-profile-2027.jpg)](https://www.moderngrindtech.com/)
 
 # David Olverson
-
 **Full-stack software engineer · Founder of Modern Grind Technology · U.S. Army veteran**
 
-I build software for the people on both sides of an order. A customer books a service, a dispatcher assigns the work, and the person handling payments needs to see the same information. I design the interfaces and build the APIs that keep those steps in sync.
+I build the software behind bookings, orders and payments. For [Service Plug](https://www.moderngrindtech.com/case-studies/2k-service-plug), I connected a React storefront, a Node.js API and a Discord bot so customers and staff can follow the same order from request to payout.
 
-Based in San Antonio, Texas. Open to full-time and contract work locally or remotely in the U.S.
+Based in **San Antonio, Texas**. Available for full-time engineering roles, agency partnerships and contract projects, locally or remotely across the U.S.
 
-[LinkedIn](https://www.linkedin.com/in/davidolversondev/) · [Interactive portfolio](https://www.moderngrindtech.com/demos) · [Email me](mailto:david@moderngrindtech.com)
+[**Discuss a project**](mailto:david@moderngrindtech.com?subject=Project%20inquiry) · [**LinkedIn**](https://www.linkedin.com/in/davidolversondev/) · [**Review the code**](./ENGINEERING.md)
 
-## Try the software
+## Try a workflow
 
-| Project | What to try |
+| [Business OS](https://www.moderngrindtech.com/demos/business-os) | [AI Automation Studio](https://www.moderngrindtech.com/demos/automation-studio) |
 | --- | --- |
-| [Business OS](https://www.moderngrindtech.com/demos/business-os) | Pick an industry, open a job on the dispatch board and follow it from quote to invoice. |
-| [AI Automation Studio](https://www.moderngrindtech.com/demos/automation-studio) | Review an approval, simulate a delivery failure and retry without sending a duplicate. |
-| [API examples](https://www.moderngrindtech.com/demos/api) | Test what happens when two edits conflict or a request is repeated. |
+| [![Salon bookings, schedule and payment totals](./assets/work/business-os.jpg)](https://www.moderngrindtech.com/demos/business-os) | [![Auto repair workflow templates and approval queue](./assets/work/automation-studio.jpg)](https://www.moderngrindtech.com/demos/automation-studio) |
+| Open a customer request, approve a quote and follow the job through scheduling and invoicing. | Run a workflow, review the approval step and retry a simulated delivery failure. Check whether the customer gets a duplicate. |
 
-The demos use fictional records and simulated payments across 24 industries.
+[Explore 24 industries](https://www.moderngrindtech.com/demos) · [Try the API examples](https://www.moderngrindtech.com/demos/api). The demos use sample records and simulated payments.
 
 ## Client work
 
-**[Service Plug](https://www.moderngrindtech.com/case-studies/2k-service-plug)**  
-I built a React storefront, Node.js API and Discord bot around one order record. Staff can quote requests, assign work and track payouts. Stripe webhooks update Discord access when a membership changes.
+- **[Service Plug · Marketplace and memberships](https://www.moderngrindtech.com/case-studies/2k-service-plug)** — Staff can quote orders, assign work and track payouts in one dashboard. Stripe webhooks update Discord access when a membership changes.
+- **[SolSip · Online booking](https://www.moderngrindtech.com/case-studies/solsip)** — I connected 36 treatment pages to the right Vagaro booking options and built an editor so the owner can change prices, photos and add-ons without a developer.
 
-**[SolSip](https://www.moderngrindtech.com/case-studies/solsip)**  
-I connected 36 treatment pages to their corresponding Vagaro booking options. The owner can update pricing, photos and add-ons without a code change.
+## Engineering samples
 
-## How I work
+These public templates show how I handle common failure cases. Client source code stays private.
 
-I use TypeScript, React and Next.js for interfaces, Node.js and Python for services, and PostgreSQL, Prisma and Redis for data. I deploy with Docker and Coolify and use Playwright to check customer workflows.
+| What can go wrong? | Implementation | Tests |
+| --- | --- | --- |
+| A scheduled job starts twice | [VIBE CRM scheduler](https://github.com/davidolverson/vibe-crm-template/blob/main/scripts/cron-runner.mjs) | [Overlapping runs](https://github.com/davidolverson/vibe-crm-template/blob/main/scripts/cron-runner.test.mjs) |
+| A credit rounds differently from the original charge | [Invoice calculations](https://github.com/davidolverson/remodeling-contractor-site/blob/main/lib/invoicing/money.ts) | [Rounding and invalid amounts](https://github.com/davidolverson/remodeling-contractor-site/blob/main/tests/invoicing/money.test.ts) |
+| A database change alters previous migration history | [Consulting platform](https://github.com/davidolverson/owners-rep-consulting-platform) | [Migration checks](https://github.com/davidolverson/owners-rep-consulting-platform/blob/main/tests/migration-integrity.test.ts) |
 
-My public [Claude Code verification checklist](https://github.com/davidolverson/claude-code-verification-skill) shows how I review AI-assisted changes, compare the output to the request and check for regressions.
+[Read the technical walkthrough and test results](./ENGINEERING.md)
+
+**Stack** · TypeScript, React, Next.js, Node.js, Python, PostgreSQL, Prisma, Redis, Docker, Playwright
+
+**Working together** · I take projects from requirements and interface design through implementation, deployment and maintenance. [Email me](mailto:david@moderngrindtech.com) with the role or the workflow you want to improve.
