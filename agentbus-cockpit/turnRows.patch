@@ -1,0 +1,56 @@
+diff --git a/src/data/turnRows.ts b/src/data/turnRows.ts
+--- a/src/data/turnRows.ts
++++ b/src/data/turnRows.ts
+@@ -22,7 +22,7 @@
+ // the conversation renders only the turns whose row did change. Returns prev
+ // itself when nothing changed.
+ export function keepRows(prev: Turn[], next: Turn[]): Turn[] {
+-  if (prev.length === 0) return next;
++  if (prev.length === 0) return next.length === 0 ? prev : next;
+   const was = new Map(prev.map((t) => [t.id, t]));
+   let changed = prev.length !== next.length;
+   const out = next.map((t, i) => {
+diff --git a/src/__tests__/turnRows.test.ts b/src/__tests__/turnRows.test.ts
+new file mode 100644
+--- /dev/null
++++ b/src/__tests__/turnRows.test.ts
+@@ -0,0 +1,39 @@
++import { describe, expect, it } from 'vitest';
++import { keepRows } from '../data/turnRows';
++import type { Turn } from '../types';
++
++function row(n: number, text = 'done'): Turn {
++  const time = '2026-12-09T10:00:00Z';
++  return {
++    id: `t${n}`, turnNumber: n, sessionId: 's1', startedAt: time, state: 'completed', prompt: 'go',
++    answers: [{ text, time }, { text: 'last', time }], reply: 'last',
++    usage: null, costUsd: null, costComplete: false,
++  };
++}
++
++describe('keepRows', () => {
++  it('keeps the same list on another read, even before the first turn', () => {
++    const empty: Turn[] = [];
++    expect(keepRows(empty, [])).toBe(empty);
++    const first = [row(1)];
++    expect(keepRows(empty, first)).toEqual(first);
++    expect(keepRows(first, [row(1)])).toBe(first);
++    expect(keepRows(first, [])).toEqual([]);
++  });
++
++  it('keeps a turn by id when an older page puts it at a new position', () => {
++    const prev = [row(2)];
++    const next = [row(1), row(2)];
++    const shown = keepRows(prev, next);
++    expect(shown).toEqual(next);
++    expect(shown[1]).toBe(prev[0]);
++  });
++
++  it('replaces only the turn whose earlier answer changed, even when its last reply stayed the same', () => {
++    const prev = [row(1), row(2)];
++    const next = [row(1, 'revised'), row(2)];
++    const shown = keepRows(prev, next);
++    expect(shown[0]).toBe(next[0]);
++    expect(shown[1]).toBe(prev[1]);
++  });
++});
