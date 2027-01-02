@@ -1,13 +1,13 @@
 [![Modern Grind Technology • Software engineering and AI automation](./assets/signature/mgt-profile-2027.jpg)](https://www.moderngrindtech.com/)
 
 # David Olverson
-**Full-stack software engineer · Founder of Modern Grind Technology · U.S. Army veteran**
+**Full-stack software engineer · Founder of [Modern Grind Technology](https://github.com/ModernGrindTech) · U.S. Army veteran**
 
 I build the software behind bookings, orders and payments. For [Service Plug](https://www.moderngrindtech.com/case-studies/2k-service-plug), I connected a React storefront, a Node.js API and a Discord bot so web orders and Discord tickets stay in sync while staff assign work and track payouts.
 
 Based in **San Antonio, Texas**. Available for full-time engineering roles, agency partnerships and contract projects, locally or remotely across the U.S.
 
-[**Discuss a project**](mailto:david@moderngrindtech.com?subject=Project%20inquiry) · [**LinkedIn**](https://www.linkedin.com/in/davidolversondev/) · [**Review the code**](./ENGINEERING.md)
+[**Discuss a role**](mailto:david@moderngrindtech.com?subject=Engineering%20role) · [**Discuss a project**](mailto:david@moderngrindtech.com?subject=Project%20inquiry) · [**LinkedIn**](https://www.linkedin.com/in/davidolversondev/) · [**Review the code**](./ENGINEERING.md)
 
 ## Try a workflow
 
