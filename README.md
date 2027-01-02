@@ -21,7 +21,7 @@ Based in **San Antonio, Texas**. Available for full-time engineering roles, agen
 ## Client work
 
 - **[Service Plug · Marketplace and memberships](https://www.moderngrindtech.com/case-studies/2k-service-plug)**. Staff can quote orders, assign work and track payouts in one dashboard. Stripe webhooks update Discord access when a membership changes.
-- **[SolSip · Online booking](https://www.moderngrindtech.com/case-studies/solsip)**. I connected 36 treatment pages to the right Vagaro booking options and built an editor so the owner can change prices, photos and add-ons without a developer.
+- **[SolSip · Online booking](https://www.moderngrindtech.com/case-studies/solsip)**. I connected 36 treatment pages to the right Vagaro booking options and built an editor so the owner can change prices, treatment descriptions and add-ons without a developer.
 
 ## Engineering samples
 
