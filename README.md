@@ -3,7 +3,7 @@
 # David Olverson
 **Full-stack software engineer · Founder of Modern Grind Technology · U.S. Army veteran**
 
-I build the software behind bookings, orders and payments. For [Service Plug](https://www.moderngrindtech.com/case-studies/2k-service-plug), I connected a React storefront, a Node.js API and a Discord bot so customers and staff can follow the same order from request to payout.
+I build the software behind bookings, orders and payments. For [Service Plug](https://www.moderngrindtech.com/case-studies/2k-service-plug), I connected a React storefront, a Node.js API and a Discord bot so web orders and Discord tickets stay in sync while staff assign work and track payouts.
 
 Based in **San Antonio, Texas**. Available for full-time engineering roles, agency partnerships and contract projects, locally or remotely across the U.S.
 
@@ -20,8 +20,8 @@ Based in **San Antonio, Texas**. Available for full-time engineering roles, agen
 
 ## Client work
 
-- **[Service Plug · Marketplace and memberships](https://www.moderngrindtech.com/case-studies/2k-service-plug)** — Staff can quote orders, assign work and track payouts in one dashboard. Stripe webhooks update Discord access when a membership changes.
-- **[SolSip · Online booking](https://www.moderngrindtech.com/case-studies/solsip)** — I connected 36 treatment pages to the right Vagaro booking options and built an editor so the owner can change prices, photos and add-ons without a developer.
+- **[Service Plug · Marketplace and memberships](https://www.moderngrindtech.com/case-studies/2k-service-plug)**. Staff can quote orders, assign work and track payouts in one dashboard. Stripe webhooks update Discord access when a membership changes.
+- **[SolSip · Online booking](https://www.moderngrindtech.com/case-studies/solsip)**. I connected 36 treatment pages to the right Vagaro booking options and built an editor so the owner can change prices, photos and add-ons without a developer.
 
 ## Engineering samples
 
@@ -31,10 +31,11 @@ These public templates show how I handle common failure cases. Client source cod
 | --- | --- | --- |
 | A scheduled job starts twice | [VIBE CRM scheduler](https://github.com/davidolverson/vibe-crm-template/blob/main/scripts/cron-runner.mjs) | [Overlapping runs](https://github.com/davidolverson/vibe-crm-template/blob/main/scripts/cron-runner.test.mjs) |
 | A credit rounds differently from the original charge | [Invoice calculations](https://github.com/davidolverson/remodeling-contractor-site/blob/main/lib/invoicing/money.ts) | [Rounding and invalid amounts](https://github.com/davidolverson/remodeling-contractor-site/blob/main/tests/invoicing/money.test.ts) |
-| A database change alters previous migration history | [Consulting platform](https://github.com/davidolverson/owners-rep-consulting-platform) | [Migration checks](https://github.com/davidolverson/owners-rep-consulting-platform/blob/main/tests/migration-integrity.test.ts) |
+| A migration is missing or out of sequence | [Consulting platform](https://github.com/davidolverson/owners-rep-consulting-platform) | [Migration checks](https://github.com/davidolverson/owners-rep-consulting-platform/blob/main/tests/migration-integrity.test.ts) |
 
 [Read the technical walkthrough and test results](./ENGINEERING.md)
 
 **Stack** · TypeScript, React, Next.js, Node.js, Python, PostgreSQL, Prisma, Redis, Docker, Playwright
 
 **Working together** · I take projects from requirements and interface design through implementation, deployment and maintenance. [Email me](mailto:david@moderngrindtech.com) with the role or the workflow you want to improve.
+
